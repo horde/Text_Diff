@@ -1,4 +1,14 @@
 ---
+3.0.2:
+  api: 3.0.2
+  state:
+    release: stable
+    api: stable
+  date: 2026-12-22
+  license:
+    identifier: LGPL-2.1-only
+    uri: https://spdx.org/licenses/LGPL-2.1-only.html
+  notes: 'test: Expand test suite to perl and python peers'
 3.0.1:
   api: 3.0.1
   state:
@@ -93,7 +103,7 @@
   license:
     identifier: LGPL-2.1
     uri: http://www.horde.org/licenses/lgpl21
-  notes: |+
+  notes: |
     [mjr] Fix incorrect class name (PR #2, FGIKCM).
 2.2.0:
   api: 1.2.0
